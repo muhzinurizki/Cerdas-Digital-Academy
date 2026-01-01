@@ -1,66 +1,176 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎓 CerdasDigital Academy - Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<div align="center">
 
-## About Laravel
+![Laravel](https://img.shields.io/badge/Laravel-12-red?style=for-the-badge&logo=laravel)
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css)
+![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**Platform E-Learning Modern Terintegrasi**
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[Fitur](#-fitur-utama-mvp) • [Instalasi](#-instalasi) • [Struktur](#-struktur-proyek) • [Kontribusi](#-kontribusi)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📖 Tentang Proyek
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**CerdasDigital Academy** adalah solusi *Learning Management System* (LMS) berbasis web yang dirancang untuk mengotomatisasi manajemen pendidikan. Sistem ini menggantikan proses manual pendaftaran dan pembelajaran menjadi alur yang terpusat, efisien, dan terukur.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Dibangun dengan arsitektur **Monolith** menggunakan Laravel 12 dan React (Inertia.js), sistem ini memberikan pengalaman pengguna (UX) yang cepat seperti *Single Page Application* (SPA) tanpa kompleksitas API terpisah.
 
-## Laravel Sponsors
+## 🛡️ Pemberitahuan Penting (Disclaimer)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+> ⚠️ **PERHATIAN: Hak Cipta & Penggunaan Aset**
+>
+> 1.  **Kode Sumber Tidak Dapat Dikloning (No Clone):** Repositori ini bersifat privat dan proprietary. Segala bentuk penyalinan, kloning (cloning), atau *forking* tanpa izin tertulis dari pemilik proyek adalah **DILARANG KERAS**.
+> 2.  **Bukan Untuk Dijual (Not for Resale):** Aset perangkat lunak ini adalah properti eksklusif dari **CerdasDigital Academy**. Dilarang menjual, mendistribusikan ulang, atau mengkomersialkan kode ini, baik sebagian maupun keseluruhan, dengan alasan apa pun.
+> 3.  **Penggunaan Internal:** Penggunaan sistem ini dibatasi hanya untuk keperluan internal operasional CerdasDigital Academy dan pihak yang telah mendapatkan lisensi resmi.
 
-### Premium Partners
+Pelanggaran terhadap ketentuan di atas akan dikenai sanksi sesuai dengan hukum Hak Cipta yang berlaku.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+---
 
-## Contributing
+## 🚀 Tech Stack
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Komponen | Teknologi | Versi | Deskripsi |
+| :--- | :--- | :--- | :--- |
+| **Backend** | Laravel | ^12.0 | Framework PHP utama |
+| **Frontend** | React | ^18.0 | Library UI |
+| **Bridge** | Inertia.js | ^1.0 | Penghubung Laravel & React tanpa API |
+| **Styling** | Tailwind CSS | ^3.4 | Utility-first CSS framework |
+| **Icons** | Lucide React | ^0.344.0 | Icon library modern & ringan |
+| **Database** | MySQL / PostgreSQL | 8.0+ | Penyimpanan data relasional |
+| **State** | React Context / Zustand | Latest | Manajemen state global |
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## ✨ Fitur Utama (MVP)
 
-## Security Vulnerabilities
+Sistem dirancang dengan fitur-fitur esensial untuk mendukung operasional akademi:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- [x] **Landing Page Premium:** Desain responsif, modular, dan interaktif dengan animasi halus.
+- [ ] **Multi-Role Authentication (RBAC):** Manajemen akses terpisah untuk Admin, Instruktur, dan Siswa.
+- [ ] **Learning Management System (LMS):** Pemutar video terproteksi, progress tracking, dan materi PDF.
+- [ ] **Payment Gateway Integration:** Otomatisasi pembayaran kursus via Midtrans/Xendit.
+- [ ] **Sertifikat Digital:** Generate sertifikat otomatis setelah penyelesaian kursus.
+- [ ] **Analytics Dashboard:** Laporan penjualan, data siswa, dan performa instruktur.
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 🛠️ Persyaratan Sistem
+
+Sebelum melakukan instalasi, pastikan lingkungan development Anda telah memenuhi persyaratan berikut:
+
+- **PHP:** >= 8.2
+- **Composer:** >= 2.x
+- **Node.js:** >= 18.x
+- **NPM:** >= 9.x
+- **Database:** MySQL 8.0+ atau PostgreSQL 13+
+
+---
+
+## 📦 Instalasi
+
+Karena kode sumber dilindungi, proses instalasi dilakukan secara manual. Berikut langkah-langkah untuk menyiapkan environment lokal:
+
+1.  **Salin kode sumber:**
+    *Unduh file zip proyek dari sumber resmi atau transfer langsung dari tim IT.*
+
+2.  **Instal dependensi Backend:**
+    Buka terminal di root folder proyek, jalankan:
+    ```bash
+    composer install --optimize-autoloader --no-dev
+    ```
+
+3.  **Instal dependensi Frontend:**
+    ```bash
+    npm install
+    ```
+
+4.  **Konfigurasi Environment:**
+    Salin file template environment dan sesuaikan kredensial database Anda:
+    ```bash
+    cp .env.example .env
+    php artisan key:generate
+    ```
+    *Pastikan mengisi `APP_URL`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di file `.env`.*
+
+5.  **Migrasi Database & Seeding:**
+    Jalankan perintah berikut untuk membuat struktur tabel dan data awal:
+    ```bash
+    php artisan migrate --seed
+    ```
+
+6.  **Jalankan Server:**
+    Buka dua terminal terpisah untuk menjalankan backend dan frontend development server:
+    
+    *Terminal 1 (Backend):*
+    ```bash
+    php artisan serve
+    ```
+    
+    *Terminal 2 (Frontend Assets):*
+    ```bash
+    npm run dev
+    ```
+
+    Akses aplikasi di `http://localhost:8000`.
+
+---
+
+## 📁 Struktur Proyek
+
+Organisasi folder distrukturisasi untuk memudahkan skalabilitas dan pemeliharaan:
+
+```
+cerdas-digital-academy/
+├── app/                    # Core Laravel (Models, Controllers, etc)
+├── database/               # Migrations & Seeders
+├── resources/
+│   ├── css/                # Tailwind entry point
+│   ├── js/
+│   │   ├── Components/     # Reusable React Components
+│   │   │   ├── Landing/    # Modular Landing Page (Hero, Navbar, etc)
+│   │   │   ├── Dashboard/  # Dashboard Admin & Siswa
+│   │   │   └── Shared/     # Global Components (Layouts, Forms)
+│   │   ├── Pages/          # Inertia Pages
+│   │   └── app.tsx         # React Entry Point
+│   └── views/              # Blade Templates (Root)
+├── routes/                 # Web & API Routes
+└── public/                 # Public Assets
+```
+
+---
+
+## 📈 Roadmap Pengembangan
+
+Rencana pengembangan untuk menuju **Versi 1.0 Stable**:
+
+- [ ] **Q1 2024:** Finalisasi skema database dan relasi antar entitas.
+- [ ] **Q1 2024:** Implementasi Payment Gateway (Midtrans) untuk checkout kursus.
+- [ ] **Q2 2024:** Pengembangan fitur *Live Class* menggunakan WebRTC.
+- [ ] **Q2 2024:** Sistem notifikasi real-time (Email & In-App Notification).
+- [ ] **Q3 2024:** Mobile App (React Native) untuk akses siswa via smartphone.
+
+---
+
+## 🤝 Kontribusi
+
+Karena ini adalah proyek proprietari, kami **tidak menerima** kontribusi publik (Pull Request) dari luar tim pengembang internal.
+
+Jika Anda menemukan *bug* atau memiliki saran fitur, silakan hubungi tim internal IT melalui kanal resmi perusahaan.
+
+---
+
+## 📄 Lisensi
+
+**© 2024 CerdasDigital Academy. All Rights Reserved.**
+
+Kode sumber, desain antarmuka, dan aset digital dalam repositori ini dilindungi undang-undang Hak Cipta. Penggunaan tanpa izin tertulis adalah tindakan ilegal.
+
+<div align="center">
+  <sub>Dibuat dengan ❤️ oleh Tim NusaKode Labs - Muhzinur Rizki</sub>
+</div>
